@@ -1,4 +1,4 @@
-# MP3 Cover Tool — Lite
+# MP3 Cover Tool - Lite
 
 The small version. Adds album cover images to MP3 files for Spotify local
 files. **This build has no YouTube song downloader**, so it doesn't include
@@ -16,7 +16,7 @@ Everything about *covering* your MP3s is here:
   square** so art fills Spotify's tile without stretching.
 - Add the same cover to **many MP3s at once**, gathered across several drops
   or picks (with a Clear button).
-- **Paste a YouTube link to use that video's thumbnail as the cover** — this
+- **Paste a YouTube link to use that video's thumbnail as the cover** - this
   is kept because it only downloads a small image (no yt-dlp/FFmpeg needed).
 - Dark/light mode (remembered), last-folder memory, open-output-folder, and
   an overwrite warning.
